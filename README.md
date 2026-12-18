@@ -1,163 +1,41 @@
-<div align="center">
+# Junior Silva
 
-# JUNIOR SILVA
+**Senior Systems Analyst · Production Operations · SRE · Change Manager**
+Curitiba, Brazil · [Resume](https://juniorze.github.io) · [LinkedIn](https://www.linkedin.com/in/jose-wilson-jr/)
 
-### Systems Analyst • Change Manager • Automation Builder
+I've spent the last 7 years in production support for critical systems in the financial and automotive sectors: incidents, monitoring, troubleshooting, war rooms, root cause analysis, and change management. Most of what I write here comes out of that work. If a task keeps landing on someone during a shift, I try to turn it into a script or a tool.
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2500&pause=1500&color=9CA3AF&center=true&vCenter=true&width=900&lines=Managing+Changes+at+Scale;Building+AI-Powered+Workflows;Automating+Processes;Improving+System+Reliability;Turning+Operations+into+Code" />
+## What I'm building
 
-</div>
+### [Nagstamon fork for Nagios and Zabbix](https://github.com/juniorze/Nagstamon)
 
-<br>
+Nagstamon has been on my desktop through most of my years in operations. The original project, by Henri Wahl and contributors, supports a long list of monitoring servers; I only need Nagios and Zabbix, so I forked it, removed the rest, and started adding what I kept missing during incidents.
 
-<div align="center">
+- Local alert history with timeline and search, plus shift, recurrence, response time, and availability reports (CSV, JSON, PDF)
+- P1–P5 priority columns from your own rules, with time left to acknowledge and resolve
+- Alert owner and shift handover notes
+- Automatic downtime for selected WARNING alerts and for up to three maintenance windows (GMUD)
+- Local scripts on alert transitions, a signed JSON webhook, Telegram notifications and commands
+- Local MCP integration to query problems and request acknowledgements, downtime, and rechecks
 
-![Status](https://img.shields.io/badge/STATUS-OPERATIONAL-374151?style=for-the-badge)
-![Focus](https://img.shields.io/badge/FOCUS-SRE_&_AUTOMATION-4B5563?style=for-the-badge)
-![AI](https://img.shields.io/badge/AI-IN_PROGRESS-6B7280?style=for-the-badge)
-![Location](https://img.shields.io/badge/BRAZIL-ONLINE-1F2937?style=for-the-badge)
+Python and Qt, Windows 11 first, GPLv2. Dynatrace support (Problems API v2) is experimental. No installer yet; it runs from source and reuses existing Nagstamon profiles.
 
-</div>
+## Day to day
 
----
+| Area | Tools |
+| --- | --- |
+| Monitoring | Nagios, Zabbix, Dynatrace, Elastic |
+| Platforms | Linux, Windows, AWS, Rancher |
+| Messaging and jobs | RabbitMQ, ActiveMQ, Jenkins, Rundeck |
+| Data | PostgreSQL, Oracle, SQL Server |
+| Automation | Python, Shell Script |
+| Process | Incident and problem management, RCA, change management (GMUD, CAB), Jira |
 
-## SYSTEM PROFILE
+## Results I can point to
 
-```yaml
-name: Junior Silva
+- Recurring tickets cut from about 230 a month to 10–15 through root cause work.
+- CDB closing process automated from roughly 3 hours to 20–30 minutes, with checkpoints, logging, failure recovery, and S3 integration.
 
-education:
-  - Analysis and Systems Development
+## Contact
 
-current_role:
-  - Systems Analyst
-  - Change Manager
-
-specialization:
-  - Change Management
-  - Process Automation
-  - Reliability Engineering
-
-focus:
-  - Artificial Intelligence
-  - SRE Practices
-  - Workflow Automation
-  - Operational Excellence
-
-principles:
-  - Automate repetitive work
-  - Measure before acting
-  - Reliability over complexity
-  - Continuous improvement
-```
-
----
-
-## CURRENT INTERESTS
-
-```text
-[✓] AI Agents
-[✓] Workflow Orchestration
-[✓] Process Automation
-[✓] Reliability Engineering
-[✓] Observability
-[✓] Infrastructure Automation
-[ ] Never finished
-```
-
----
-
-## TECHNOLOGY STACK
-
-### Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,typescript,react,vite,tailwind" />
-</p>
-
-### Operations & Reliability
-
-<p>
-  <img src="https://skillicons.dev/icons?i=linux,grafana,jenkins,bash,git" />
-</p>
-
-### Automation
-
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,linux,bash" />
-</p>
-
-### Databases
-
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" />
-</p>
-
-### Currently Exploring
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python" />
-</p>
-
----
-
-## OPERATIONAL MINDSET
-
-```text
-INCIDENTS       → Investigate
-PROCESSES       → Automate
-CHANGES         → Govern
-SYSTEMS         → Improve
-REPETITION      → Eliminate
-DATA            → Measure
-```
-
----
-
-## GITHUB TELEMETRY
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=juniorze&show_icons=true&theme=transparent&hide_border=true"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=juniorze&layout=compact&theme=transparent&hide_border=true"/>
-
-</div>
-
----
-
-## ACTIVITY
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com?user=juniorze&theme=dark&hide_border=true&background=00000000" />
-
-</div>
-
----
-
-## CONNECT
-
-<div align="center">
-
-<a href="mailto:junior.ze.jw@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-374151?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/jose-wilson-jr/">
-<img src="https://img.shields.io/badge/LINKEDIN-374151?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/juniorze">
-<img src="https://img.shields.io/badge/GITHUB-374151?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-> Reliability is not a feature. It is the foundation.
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/jose-wilson-jr/) · [Email](mailto:junior.ze.jw@gmail.com)
