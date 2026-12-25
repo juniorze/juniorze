@@ -3,7 +3,7 @@
 **Senior Systems Analyst · Production Operations · SRE · Change Manager**
 Curitiba, Brazil · [Resume](https://juniorze.github.io) · [LinkedIn](https://www.linkedin.com/in/jose-wilson-jr/)
 
-I've spent the last 7 years in production support for critical systems in the financial and automotive sectors: incidents, monitoring, troubleshooting, war rooms, root cause analysis, and change management. Most of what I write here comes out of that work. If a task keeps landing on someone during a shift, I try to turn it into a script or a tool.
+I've spent the last 8 years in production support for critical systems in the financial and automotive sectors: incidents, monitoring, troubleshooting, war rooms, root cause analysis, and change management. Most of what I write here comes out of that work. If a task keeps landing on someone during a shift, I try to turn it into a script or a tool.
 
 ## What I'm building
 
